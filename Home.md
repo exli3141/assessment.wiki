@@ -12,3 +12,6 @@ Welcome to the assessment wiki!
 Chromeでしか動かないと言われていますが、
 Firefoxでも問題ありません。
 IEはMicrosoft非推奨です。この診断でもサポートされていません。
+
+## 診断結果
+[診断結果詳細](Results)を参照してください。
